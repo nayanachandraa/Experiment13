@@ -26,4 +26,4 @@ jobs:
           push: true
           tags: |
             gayathri631/experiment13:latest
-            gayathri631/experiment13:v1
+            gayathri631/experiment13:v2
